@@ -1,5 +1,5 @@
 ## Hi there 👋
-### 🌱 **_Title 1_**
+### 🌱 **_Subeen Lee_**
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [![GitHub](https://badgen.net/badge/icon/github?icon=github&label)](https://github.com)
@@ -14,7 +14,7 @@
     3.C
 
 ### 🤔 **_Title 2_**
-[![ForTheBadge winter-is-coming](http://ForTheBadge.com/images/badges/winter-is-coming.svg)](http://ForTheBadge.com)
+[![ForTheBadge spring-is-coming](http://ForTheBadge.com/images/badges/winter-is-coming.svg)](http://ForTheBadge.com)
 * * *
 [![saythanks](https://img.shields.io/badge/say-thanks-ff69b4.svg)](https://saythanks.io/to/kennethreitz)
 [![GitHub followers](https://img.shields.io/github/followers/Naereen.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/Naereen?tab=followers)
